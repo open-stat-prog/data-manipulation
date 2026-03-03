@@ -1,0 +1,25 @@
+---
+title: "Knowledge Quiz: Tutorial 1"
+---
+
+::: {.column-margin}
+
+:::: {.callout-note}
+- Click the check-mark button to check your answer.
+- Click the question-mark button to see an explanation of the solution.
+::::
+
+:::
+
+```{r quiz1}
+#| echo: FALSE
+#| results: "asis"
+
+exams2forms::exams2forms(
+  file = list(
+    "base_r.Rmd",
+    "array.Rmd"
+  ),
+  edir = here::here("quizzes", "Sorting", "questions")
+)
+```

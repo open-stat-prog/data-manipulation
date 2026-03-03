@@ -1,0 +1,5 @@
+---
+title: "Sorting"
+---
+
+Sorting is a fundamental step in data analysis because it helps bring structure and clarity to your data. By ordering values or rows based on specific variables, you can quickly identify patterns, locate minimum and maximum values, and make comparisons more intuitive. Well-sorted data is easier to interpret, summarize, and present.
